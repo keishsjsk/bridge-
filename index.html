@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignBridge — жесты и речь в одном диалоге</title>
+<meta name="description" content="SignBridge распознаёт жесты казахского жестового языка с камеры ноутбука и превращает их в предложения на казахском и русском, а речь показывает жестами 3D-персонажа. Видео не сохраняется.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SignBridge — жесты и речь в одном диалоге">
+<meta property="og:description" content="Казахский жестовый язык в текст и речь в жесты 3D-персонажа. Работает на ноутбуке, видео не сохраняется.">
+<meta property="og:image" content="https://keishsjsk.github.io/bridge-/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F4F1EC;--ink:#111110;--gold:#A8936B;--mut:#5d5a54;--line:#ddd7cc;--card:#fbf9f5}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:300 17px/1.6 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;line-height:1.1;letter-spacing:-.01em}
+h1{font-size:clamp(46px,13vw,92px)}
+h2{font-size:clamp(34px,8vw,52px);margin-bottom:22px}
+h3{font-size:28px;margin-bottom:8px}
+.dot{color:var(--gold)}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:14px}
+p{max-width:62ch}
+.mut{color:var(--mut)}
+header{padding:20px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:300;text-decoration:none;letter-spacing:-.02em}
+header a.nav{font-size:14px;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.hero{display:grid;gap:30px;padding:28px 0 56px;border:0}
+.hero .tag{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;color:var(--gold);margin:6px 0 20px}
+.hero p.lead{font-size:19px;margin-bottom:26px}
+.btn{display:inline-block;background:var(--ink);color:var(--cream);padding:14px 26px;border-radius:99px;text-decoration:none;font-size:15px;font-weight:400}
+.frame{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.hero .frame{max-width:360px}
+.grid{display:grid;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card .n{font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--gold);line-height:1}
+.shots{display:grid;gap:22px;align-items:start}
+.shots figcaption{font-size:14px;color:var(--mut);margin-top:10px}
+.shots .phone{max-width:280px}
+.ph{background:var(--ink);color:var(--cream);border-radius:22px;padding:34px 26px}
+.ph h2{color:var(--cream)}
+.ph .dot{color:#C8B89A}
+.contact{display:grid;gap:14px;margin-top:10px}
+.contact div{border-bottom:1px solid var(--line);padding:14px 0}
+.note{font-size:14px;color:var(--mut);margin-top:18px}
+footer{padding:32px 0 48px;font-size:14px;color:var(--mut);border-top:1px solid var(--line)}
+@media(min-width:760px){
+ body{font-size:18px}
+ section{padding:96px 0}
+ .hero{grid-template-columns:1.2fr 1fr;align-items:center;gap:56px}
+ .hero .frame{max-width:none}
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .shots{grid-template-columns:2.2fr 1fr}
+ .shots .wide{grid-column:1/-1;max-width:520px}
+ .ph{padding:56px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top">bridge<span class="dot">.</span></a>
+  <a class="nav" href="#contacts">Контакты</a>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow">Technopark EXPO · студенческий проект</div>
+    <h1>SignBridge</h1>
+    <div class="tag" lang="kk">Жест пен сөздің арасындағы көпір</div>
+    <p class="lead">Переводит жесты казахского жестового языка в текст, а речь — в жесты 3D-персонажа. Всё работает на обычном ноутбуке.</p>
+    <a class="btn" href="#how">Как это работает</a>
+  </div>
+  <div class="frame"><img src="img/hero.webp" width="640" height="819" alt="3D-персонаж SignBridge, который показывает жесты"></div>
+</div>
+
+<section id="problem"><div class="wrap">
+  <div class="eyebrow">Проблема</div>
+  <h2>Глухие и слышащие часто не могут просто поговорить</h2>
+  <p>Большинство слышащих людей не знают жестового языка, а для глухих и слабослышащих письменный и разговорный язык бывает не родным. Переводчик-сурдопереводчик есть не всегда и не у каждого.</p>
+  <p style="margin-top:14px">Мы хотим сделать первый шаг проще: чтобы короткий разговор в очереди, у врача или в классе можно было начать без подготовки и без специальных устройств.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="eyebrow">Как это работает</div>
+  <h2>Три части одного приложения</h2>
+  <div class="grid three">
+    <div class="card"><div class="n">01</div><h3>Жесты → текст</h3>
+      <p class="mut">Камера ноутбука и MediaPipe находят руки и лицо. Жесты сравниваются со словарём с учётом положения руки относительно лица, из них собирается предложение на казахском и русском.</p></div>
+    <div class="card"><div class="n">02</div><h3>Речь → жесты</h3>
+      <p class="mut">Человек говорит или печатает фразу на русском или казахском. 3D-персонаж показывает её жестами по записям из словаря; слов, которых там нет, показывает текстом.</p></div>
+    <div class="card"><div class="n">03</div><h3>Словарь</h3>
+      <p class="mut">Тренер записывает новый жест в один клик: обратный отсчёт, запись и автоматическая остановка. Новые жесты сразу появляются и в распознавании, и у персонажа.</p></div>
+  </div>
+</div></section>
+
+<section id="screens"><div class="wrap">
+  <div class="eyebrow">Скриншоты</div>
+  <h2>Так выглядит приложение</h2>
+  <div class="shots">
+    <figure><div class="frame"><img src="img/shot-speech.webp" width="1400" height="929" loading="lazy" alt="Вкладка «Речь → жесты»: персонаж показывает жест «Достар»"></div>
+      <figcaption>«Речь → жесты»: фраза «Рахмет Достар», персонаж показывает жесты по очереди</figcaption></figure>
+    <figure class="phone"><div class="frame"><img src="img/shot-speech-phone.webp" width="560" height="1149" loading="lazy" alt="Та же вкладка на телефоне"></div>
+      <figcaption>То же на телефоне</figcaption></figure>
+    <figure class="wide"><div class="frame"><img src="img/shot-dictionary.webp" width="900" height="1267" loading="lazy" alt="Вкладка «Словарь» со списком записанных жестов"></div>
+      <figcaption>«Словарь»: список жестов и записей тренера</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="privacy"><div class="wrap">
+  <div class="ph">
+    <div class="eyebrow">Приватность</div>
+    <h2>Видео не сохраняется<span class="dot">.</span></h2>
+    <p>Камера нужна только для распознавания. Сохраняются лишь координаты точек рук и лица — не изображение. Приложение работает локально на ноутбуке: сервер, база и страница живут на вашем компьютере. Жест попадает в словарь, только когда тренер сам нажимает запись. Распознавание речи в Chrome идёт через серверы Google.</p>
+  </div>
+</div></section>
+
+<section id="contacts"><div class="wrap">
+  <div class="eyebrow">Контакты</div>
+  <h2>Команда SignBridge</h2>
+  <p class="mut">Покажем приложение вживую на стенде Technopark EXPO. Напишите нам, если хотите попробовать, обсудить или помочь со словарём жестов.</p>
+  <div class="contact">
+    <!-- TODO contact -->
+    <div>Имя Фамилия · Telegram @username</div>
+    <!-- TODO contact -->
+    <div>Имя Фамилия · Telegram @username</div>
+    <!-- TODO contact -->
+    <div>Имя Фамилия · Telegram @username</div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">SignBridge · студенческий проект, Казахстан · <span lang="kk">Жест пен сөздің арасындағы көпір</span></div></footer>
+</body>
+</html>
