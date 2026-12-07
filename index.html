@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bridge — жесты и речь в одном диалоге</title>
-<meta name="description" content="Bridge распознаёт жесты казахского жестового языка с камеры ноутбука и превращает их в предложения на казахском и русском, а речь показывает жестами 3D-персонажа. Видео не сохраняется.">
+<meta name="description" content="Bridge переводит казахский жестовый язык в текст, а речь — в жесты.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Bridge — жесты и речь в одном диалоге">
-<meta property="og:description" content="Казахский жестовый язык в текст и речь в жесты 3D-персонажа. Работает на ноутбуке, видео не сохраняется.">
+<meta property="og:description" content="Казахский жестовый язык в текст, речь — в жесты.">
 <meta property="og:image" content="https://keishsjsk.github.io/bridge-/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -75,10 +75,10 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--mut);border-top:1px solid 
 <main id="top">
 <div class="wrap hero">
   <div>
-    <div class="eyebrow">Technopark EXPO · студенческий проект</div>
+    <div class="eyebrow">Technopark EXPO</div>
     <h1>Bridge</h1>
     <div class="tag" lang="kk">Жест пен сөздің арасындағы көпір</div>
-    <p class="lead">Переводит жесты казахского жестового языка в текст, а речь — в жесты 3D-персонажа. Всё работает на обычном ноутбуке.</p>
+    <p class="lead">Переводит казахский жестовый язык в текст, а речь — в жесты.</p>
     <a class="btn" href="#how">Как это работает</a>
   </div>
   <div class="frame"><img src="img/hero.webp" width="640" height="819" alt="3D-персонаж Bridge, который показывает жесты"></div>
@@ -87,8 +87,7 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--mut);border-top:1px solid 
 <section id="problem"><div class="wrap">
   <div class="eyebrow">Проблема</div>
   <h2>Глухие и слышащие часто не могут просто поговорить</h2>
-  <p>Большинство слышащих людей не знают жестового языка, а для глухих и слабослышащих письменный и разговорный язык бывает не родным. Переводчик-сурдопереводчик есть не всегда и не у каждого.</p>
-  <p style="margin-top:14px">Мы хотим сделать первый шаг проще: чтобы короткий разговор в очереди, у врача или в классе можно было начать без подготовки и без специальных устройств.</p>
+  <p>Большинство людей не знают жестового языка, а сурдопереводчик рядом бывает не всегда. Bridge помогает начать разговор прямо сейчас.</p>
 </div></section>
 
 <section id="how"><div class="wrap">
@@ -96,11 +95,11 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--mut);border-top:1px solid 
   <h2>Три части одного приложения</h2>
   <div class="grid three">
     <div class="card"><div class="n">01</div><h3>Жесты → текст</h3>
-      <p class="mut">Камера ноутбука и MediaPipe находят руки и лицо. Жесты сравниваются со словарём с учётом положения руки относительно лица, из них собирается предложение на казахском и русском.</p></div>
+      <p class="mut">Камера распознаёт жесты и собирает из них фразу на казахском и русском.</p></div>
     <div class="card"><div class="n">02</div><h3>Речь → жесты</h3>
-      <p class="mut">Человек говорит или печатает фразу на русском или казахском. 3D-персонаж показывает её жестами по записям из словаря; слов, которых там нет, показывает текстом.</p></div>
+      <p class="mut">Скажите или напишите фразу — 3D-персонаж покажет её жестами.</p></div>
     <div class="card"><div class="n">03</div><h3>Словарь</h3>
-      <p class="mut">Тренер записывает новый жест в один клик: обратный отсчёт, запись и автоматическая остановка. Новые жесты сразу появляются и в распознавании, и у персонажа.</p></div>
+      <p class="mut">Новый жест записывается в один клик и сразу начинает работать.</p></div>
   </div>
 </div></section>
 
@@ -109,11 +108,11 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--mut);border-top:1px solid 
   <h2>Так выглядит приложение</h2>
   <div class="shots">
     <figure><div class="frame"><img src="img/shot-speech.webp" width="1400" height="929" loading="lazy" alt="Вкладка «Речь → жесты»: персонаж показывает жест «Достар»"></div>
-      <figcaption>«Речь → жесты»: фраза «Рахмет Достар», персонаж показывает жесты по очереди</figcaption></figure>
+      <figcaption>Речь → жесты</figcaption></figure>
     <figure class="phone"><div class="frame"><img src="img/shot-speech-phone.webp" width="560" height="1149" loading="lazy" alt="Та же вкладка на телефоне"></div>
-      <figcaption>То же на телефоне</figcaption></figure>
+      <figcaption>На телефоне</figcaption></figure>
     <figure class="wide"><div class="frame"><img src="img/shot-dictionary.webp" width="900" height="1267" loading="lazy" alt="Вкладка «Словарь» со списком записанных жестов"></div>
-      <figcaption>«Словарь»: список жестов и записей тренера</figcaption></figure>
+      <figcaption>Словарь жестов</figcaption></figure>
   </div>
 </div></section>
 
@@ -121,14 +120,14 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--mut);border-top:1px solid 
   <div class="ph">
     <div class="eyebrow">Приватность</div>
     <h2>Видео не сохраняется<span class="dot">.</span></h2>
-    <p>Камера нужна только для распознавания. Сохраняются лишь координаты точек рук и лица — не изображение. Приложение работает локально на ноутбуке: сервер, база и страница живут на вашем компьютере. Жест попадает в словарь, только когда тренер сам нажимает запись. Распознавание речи в Chrome идёт через серверы Google.</p>
+    <p>Мы храним только точки рук и лица, а не изображение.</p>
   </div>
 </div></section>
 
 <section id="contacts"><div class="wrap">
   <div class="eyebrow">Контакты</div>
   <h2>Команда Bridge</h2>
-  <p class="mut">Покажем приложение вживую на стенде Technopark EXPO. Напишите нам, если хотите попробовать, обсудить или помочь со словарём жестов.</p>
+  <p class="mut">Приходите на наш стенд или напишите нам.</p>
   <div class="contact">
     <!-- TODO contact -->
     <div>Имя Фамилия · Telegram @username</div>
@@ -140,6 +139,6 @@ footer{padding:32px 0 48px;font-size:14px;color:var(--mut);border-top:1px solid 
 </div></section>
 </main>
 
-<footer><div class="wrap">Bridge · студенческий проект, Казахстан · <span lang="kk">Жест пен сөздің арасындағы көпір</span></div></footer>
+<footer><div class="wrap">Bridge · <span lang="kk">Жест пен сөздің арасындағы көпір</span></div></footer>
 </body>
 </html>
